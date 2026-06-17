@@ -3,7 +3,7 @@ description = "A simple blog theme designed for personal blogs"
 # An optional tags to allow quick search
 tags = []
 license = "BSD 2-Clause License"
-homepage = "https://github.com/antipeth/cereal"
+homepage = "https://github.com/atp-gh/cereal"
 # The minimum version of Zola required
 min_version = "0.22.1"
 # An optional live demo URL
